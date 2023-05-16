@@ -2,7 +2,7 @@ Berry.Docx 是一款基于 [OpenXML SDK](https://github.com/dotnet/Open-XML-SDK)
 
 在 Berry.Docx 中，设计了一系列用于读写 Word 文档的类型，这些类型的结构如下图所示：
 
-![](https://github.com/theyangfan/Berry.Docx/blob/develop/elements_type_structure.png)
+![](https://github.com/theyangfan/Berry.Docx/raw/main/images/elements_type_structure.png)
 
 其中， `Berry.Docx.Document` 类表示 Word 文档。通过此类可以新建或加载 Word 文档，进而读写文档的内容和格式。
 
