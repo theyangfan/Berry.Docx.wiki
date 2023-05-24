@@ -14,6 +14,6 @@ Berry.Docx 是一款基于 [OpenXML SDK](https://github.com/dotnet/Open-XML-SDK)
 
 `Berry.Docx.Documents.SdtBlock` 类表示结构化文档标签。一般为文档部件或目录。
 
-`Berry.Docx.Documents.HeaderFooter` 类表示页眉或页脚。页眉页脚由段落组成，有首页的奇偶之分。
+`Berry.Docx.Documents.HeaderFooter` 类表示页眉或页脚。页眉页脚由段落组成，有首页和奇偶之分。
 
 `Berry.Docx.Field.BookmarkStart` 和 `Berry.Docx.Field.BookmarkEnd` 类分别表示书签的起始和结束标记。通过书签对内容进行标记后，我们可以使用超链接或域对该块内容进行引用或跳转到此处。
